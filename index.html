@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>11:11 Beauty</title>
+
+    <!-- LINK CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>11:11 BEAUTY</h1>
+
+        <nav id="nav">
+            <a href="#products">Products</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div id="menu-icon">☰</div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Where Beauty Meets Elegance</h2>
+            <p>Premium cosmetics crafted to enhance your natural glow.</p>
+            <button onclick="window.location='#products'">Explore Collection</button>
+        </div>
+
+        <img src="c:\Users\muskan satvilkar\OneDrive\Pictures\Screenshots\Screenshot 2025-11-23 185202.png" alt="Cosmetics">
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="section" id="products">
+        <h2>Our Bestsellers</h2>
+
+        <div class="products">
+            <div class="product" data-name="Rose Glow Serum" data-img="https://i.imgur.com/IVaBqgW.jpg">
+                <img src="c:\Users\muskan satvilkar\Downloads\nataliya-melnychuk-aAEXpc01xcg-unsplash.jpg">
+                <h3>Rose Glow Serum</h3>
+                <p>$29.99</p>
+            </div>
+
+            <div class="product" data-name="11:11 Lip Velvet" data-img="https://i.imgur.com/vkbT6By.jpg">
+                <img src="c:\Users\muskan satvilkar\Downloads\pexels-kpaukshtite-3060257.jpg">
+                <h3>11:11 Lip Velvet</h3>
+                <p>$19.99</p>
+            </div>
+
+            <div class="product" data-name="Soft Blush Palette" data-img="https://i.imgur.com/uH0t0R4.jpg">
+                <img src="c:\Users\muskan satvilkar\Downloads\pexels-828860-2639947.jpg">
+                <h3>Soft Blush Palette</h3>
+                <p>$34.99</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- MODAL POPUP -->
+    <div id="modal">
+        <div id="modal-content">
+            <img id="modal-img">
+            <h3 id="modal-title"></h3>
+            <button id="close-modal">Close</button>
+        </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+        <h2>About 11:11 Beauty</h2>
+
+        <div class="about">
+            <img src="c:\Users\muskan satvilkar\OneDrive\Pictures\Screenshots\Screenshot 2025-11-23 185202.png">
+            <p>
+                11:11 Beauty is inspired by the magical moment of wishes.
+                Our products highlight your natural beauty with clean ingredients and elegant designs.
+            </p>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+        <h2>Contact Us</h2>
+        <form>
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Your Email">
+            <textarea rows="5" placeholder="Your Message"></textarea>
+            <button class="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 11:11 Beauty</p>
+    </footer>
+
+    <!-- LINK JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
